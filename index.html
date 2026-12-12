@@ -75,7 +75,7 @@ section[id] { scroll-margin-top: 24px; }
 .role::before { content: ""; position: absolute; left: -25px; top: 25px; border: 1px solid var(--accent); background: var(--paper); width: 8px; height: 8px; border-radius: 50%; }
 .role.current::before { background: var(--accent); box-shadow: 0 0 0 4px #2f3cef1c; }
 .role-heading { display: grid; grid-template-columns: minmax(8rem, .9fr) minmax(0,1.8fr) 32px; align-items: start; gap: 12px; padding: 16px 9px; min-height: 74px; list-style: none; border-radius: 8px; }
-.role-heading::-webkit-details-marker,.blog summary::-webkit-details-marker { display: none; }
+.role-heading::-webkit-details-marker { display: none; }
 summary.role-heading:hover { background: #ebedfb; }
 .role-meta { display: flex; flex-direction: column; font-size: .83rem; color: var(--muted); }
 .role-meta time { font: .79rem/1.7 var(--mono); color: var(--accent); }
@@ -120,9 +120,6 @@ details[open] .toggle::before { content: "−"; }
 .profile { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
 .profile h3 { font-size: 1.14rem; }
 .profile p { color: var(--muted); margin-top: 5px; }
-.blog details { border-block: 1px solid var(--line); }
-.blog summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 15px 3px; list-style: none; }
-.blog p { color: var(--muted); max-width: 70ch; padding: 0 3px 17px; }
 .foot { display: flex; justify-content: space-between; gap: 12px; padding-block: 23px; color: var(--muted); font-size: .9rem; }
 .foot div { display: flex; gap: 16px; }
 .viewer { color: #f8f7f3; background: var(--night); border: 1px solid #596080; border-radius: 16px; width: min(960px,calc(100% - 26px)); max-height: calc(100% - 28px); padding: 0; overflow: auto; }
@@ -174,7 +171,7 @@ details[open] .toggle::before { content: "−"; }
 <body>
 <header class="shell bar" id="top">
 <a class="identity" href="#top"><span class="monogram" aria-hidden="true">RP</span><span lang="zh-CN">普文俊</span><span lang="en">ROGER PU</span></a>
-<nav class="nav" aria-label="Navigation"><a href="#experience"><span lang="zh-CN">履历</span><span lang="en">Experience</span></a><a href="#skills"><span lang="zh-CN">专长</span><span lang="en">Expertise</span></a><a href="#honors"><span lang="zh-CN">荣誉</span><span lang="en">Recognition</span></a><a href="#notes"><span lang="zh-CN">博客</span><span lang="en">Blog</span></a></nav>
+<nav class="nav" aria-label="Navigation"><a href="#experience"><span lang="zh-CN">履历</span><span lang="en">Experience</span></a><a href="#skills"><span lang="zh-CN">专长</span><span lang="en">Expertise</span></a><a href="#honors"><span lang="zh-CN">荣誉</span><span lang="en">Recognition</span></a></nav>
 <div class="language" aria-label="Language"><button type="button" data-language="zh-CN" lang="zh-CN" aria-pressed="true">中文</button><button type="button" data-language="en" lang="en" aria-pressed="false">EN</button></div>
 </header>
 <main>
@@ -238,9 +235,6 @@ details[open] .toggle::before { content: "−"; }
 </div></section>
 <section class="shell section profile" id="education"><div><header class="section-head"><span class="eyebrow">EDUCATION</span><h2><span lang="zh-CN">教育背景</span><span lang="en">Education</span></h2></header><h3><span lang="zh-CN">西安理工大学</span><span lang="en">Xi’an University of Technology</span></h3><p><span lang="zh-CN">工学学士 · 材料科学与工程</span><span lang="en">Bachelor of Engineering · Materials Science and Engineering</span></p></div>
 <div><header class="section-head"><span class="eyebrow">LANGUAGES</span><h2><span lang="zh-CN">语言能力</span><span lang="en">Languages</span></h2></header><p><span lang="zh-CN">中文 · 母语或双语水平</span><span lang="en">Chinese · Native or bilingual proficiency</span></p><p><span lang="zh-CN">英语 · 职业工作水平</span><span lang="en">English · Professional working proficiency</span></p></div></section>
-<section class="shell section blog" id="notes"><header class="section-head"><span class="eyebrow">BLOG</span><h2><span lang="zh-CN">技术博客</span><span lang="en">Technical blog</span></h2></header>
-<details id="notes-pages"><summary><strong><span lang="zh-CN">用 GitHub Pages 搭建个人站（示例）</span><span lang="en">A personal site with GitHub Pages (sample)</span></strong><span class="toggle" aria-hidden="true"></span></summary>
-<p><span lang="zh-CN">把主页和博客放进 Git 仓库，可以通过提交历史追踪每次修改。接入自有域名时，先在 GitHub Pages 绑定域名，再添加 DNS 记录。证书签发后，用 HTTPS 检查首页和文章链接。</span><span lang="en">Keeping the site in a Git repository gives the homepage and blog a revision history. Configure the custom domain in GitHub Pages before adding DNS records. Once the certificate is ready, check the homepage and article links over HTTPS.</span></p></details></section>
 </main>
 <footer class="shell foot"><span><span lang="zh-CN">普文俊 · 职业履历</span><span lang="en">Roger Pu · Career profile</span></span><div><a href="https://www.linkedin.com/in/puwenjun/">LinkedIn</a><a href="#top"><span lang="zh-CN">返回顶部</span><span lang="en">Back to top</span></a></div></footer>
 <dialog class="viewer" aria-labelledby="viewer-title">
