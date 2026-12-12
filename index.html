@@ -120,8 +120,9 @@ details[open] .toggle::before { content: "−"; }
 .profile { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
 .profile h3 { font-size: 1.14rem; }
 .profile p { color: var(--muted); margin-top: 5px; }
-.foot { display: flex; justify-content: space-between; gap: 12px; padding-block: 23px; color: var(--muted); font-size: .9rem; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-block: 23px; color: var(--muted); font-size: .9rem; }
 .foot div { display: flex; gap: 16px; }
+.icp-filing { flex-basis: 100%; text-align: center; }
 .viewer { color: #f8f7f3; background: var(--night); border: 1px solid #596080; border-radius: 16px; width: min(960px,calc(100% - 26px)); max-height: calc(100% - 28px); padding: 0; overflow: auto; }
 .viewer::backdrop { background: #12152adf; }
 .viewer form { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; gap: 10px; }
@@ -236,7 +237,7 @@ details[open] .toggle::before { content: "−"; }
 <section class="shell section profile" id="education"><div><header class="section-head"><span class="eyebrow">EDUCATION</span><h2><span lang="zh-CN">教育背景</span><span lang="en">Education</span></h2></header><h3><span lang="zh-CN">西安理工大学</span><span lang="en">Xi’an University of Technology</span></h3><p><span lang="zh-CN">工学学士 · 材料科学与工程</span><span lang="en">Bachelor of Engineering · Materials Science and Engineering</span></p></div>
 <div><header class="section-head"><span class="eyebrow">LANGUAGES</span><h2><span lang="zh-CN">语言能力</span><span lang="en">Languages</span></h2></header><p><span lang="zh-CN">中文 · 母语或双语水平</span><span lang="en">Chinese · Native or bilingual proficiency</span></p><p><span lang="zh-CN">英语 · 职业工作水平</span><span lang="en">English · Professional working proficiency</span></p></div></section>
 </main>
-<footer class="shell foot"><span><span lang="zh-CN">普文俊 · 职业履历</span><span lang="en">Roger Pu · Career profile</span></span><div><a href="https://www.linkedin.com/in/puwenjun/">LinkedIn</a><a href="#top"><span lang="zh-CN">返回顶部</span><span lang="en">Back to top</span></a></div></footer>
+<footer class="shell foot"><span><span lang="zh-CN">普文俊 · 职业履历</span><span lang="en">Roger Pu · Career profile</span></span><div><a href="https://www.linkedin.com/in/puwenjun/">LinkedIn</a><a href="#top"><span lang="zh-CN">返回顶部</span><span lang="en">Back to top</span></a></div><p class="icp-filing"><a href="https://beian.miit.gov.cn/" lang="zh-CN">粤ICP备2026194636号</a></p></footer>
 <dialog class="viewer" aria-labelledby="viewer-title">
 <form method="dialog"><div class="viewer-controls"><button type="button" data-step="-1" aria-label="Previous image">‹</button><button type="button" data-step="1" aria-label="Next image">›</button></div><output></output><button aria-label="Close image viewer">×</button></form>
 <img alt=""><h2 id="viewer-title"></h2>
