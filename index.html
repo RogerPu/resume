@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="普文俊 Roger Pu 的双语职业履历、技术专长、荣誉和认证。">
+<title>普文俊 · 职业履历与荣誉</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #f8f7f3;
+  --white: #fffefa;
+  --ink: #151724;
+  --muted: #53576a;
+  --line: #dcdce3;
+  --accent: #2f3cef;
+  --night: #1a1d34;
+  --wide: min(1280px, calc(100% - 104px));
+  --mono: "Cascadia Mono", Consolas, monospace;
+  --sans: "Inter", "Segoe UI", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+html[lang="zh-CN"] span[lang="en"], html[lang="en"] span[lang="zh-CN"] { display: none; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.65 var(--sans); }
+h1,h2,h3,p,figure { margin: 0; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; }
+button,summary { cursor: pointer; }
+:where(a,button,summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.shell { width: var(--wide); margin-inline: auto; }
+section[id] { scroll-margin-top: 24px; }
+.bar { height: 74px; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; }
+.identity { display: inline-flex; align-items: center; gap: 10px; justify-self: start; font-size: .89rem; font-weight: 730; white-space: nowrap; }
+.monogram { display: grid; place-items: center; width: 34px; height: 34px; background: var(--accent); border-radius: 50%; color: white; font: 700 .79rem var(--mono); }
+.nav { display: flex; gap: clamp(18px, 3.1vw, 48px); color: var(--muted); font-size: .9rem; white-space: nowrap; }
+.nav a:hover, .foot a:hover { color: var(--accent); }
+.language { display: flex; justify-self: end; border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+.language button { min-width: 38px; min-height: 31px; border: 0; border-radius: 99px; background: transparent; color: var(--muted); padding: 3px 8px; font-size: .8rem; }
+.language button[aria-pressed="true"] { background: var(--ink); color: white; font-weight: 650; }
+.eyebrow { color: var(--accent); font-family: var(--mono); font-size: .76rem; font-weight: 650; letter-spacing: .14em; text-transform: uppercase; }
+.hero { display: grid; grid-template-columns: 1fr 1.03fr; column-gap: clamp(26px,4.4vw,72px); padding-block: clamp(35px,5vw,68px) clamp(30px,4vw,51px); }
+.hero-copy { align-self: center; }
+.hero h1 { font-size: clamp(3.75rem, 8.65vw, 8.6rem); line-height: .91; font-weight: 735; letter-spacing: -.103em; margin: .17em 0 .22em -.075em; white-space: nowrap; }
+.hero h1 b { color: var(--accent); font-weight: inherit; }
+.hero h2 { max-width: 25ch; font-size: clamp(1.2rem,2.25vw,1.85rem); line-height: 1.28; letter-spacing: -.038em; font-weight: 680; }
+.hero p { max-width: 53ch; color: var(--muted); margin-top: 14px; }
+.actions { margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 8px 17px; border: 1px solid #c9cbda; border-radius: 99px; color: var(--ink); font-size: .9rem; font-weight: 650; transition: background .22s, color .22s, border-color .22s; }
+.button:hover { background: #e9eafe; border-color: var(--accent); }
+.button.primary { background: var(--accent); color: white; border-color: var(--accent); }
+.button.primary:hover { background: #2530c9; }
+.art { min-height: clamp(390px, 42vw, 570px); border-radius: 34% 9% 27% 10% / 20% 10% 22% 11%; position: relative; isolation: isolate; min-width: 0; overflow: hidden; background: radial-gradient(ellipse at 42% 28%, #e4eafe, #aebcf5); }
+.art::before { content: ""; position: absolute; inset: 13% 21% 16%; border-radius: 58% 48% 63% 40% / 64% 53% 44% 43%; transform: rotate(31deg); background: radial-gradient(ellipse at 64% 20%, #ebedff 0%, #7d8ef7 23%, #2537cf 52%, #141d73 71%, #9faefa 95%); box-shadow: 14px 23px 40px #2b3c8734; }
+.art canvas { visibility: hidden; position: absolute; inset: 0; width: 100%; height: 100%; }
+.art[data-ready] canvas { visibility: visible; }
+.motion { position: absolute; bottom: 32px; right: 37px; width: 42px; height: 42px; border: 1px solid #29357965; color: #222965; background: #edf0fe92; border-radius: 50%; display: grid; place-items: center; }
+.motion[hidden] { display: none; }
+.motion::before { content: ""; width: 9px; height: 11px; border-inline: 2px solid currentColor; }
+.motion[aria-pressed="true"]::before { width: 0; height: 0; border: 0; border-left: 9px solid currentColor; border-top: 6px solid transparent; border-bottom: 6px solid transparent; margin-left: 3px; }
+.motion:hover { background: #f8f9ff; }
+.metrics { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); margin-block: 0; border-block: 1px solid var(--line); }
+.metrics li { padding: 21px 17px 23px; border-left: 1px solid var(--line); }
+.metrics li:first-child { padding-left: 0; border-left: 0; }
+.metrics strong { display: block; font-size: clamp(2.3rem,4.65vw,4.8rem); font-weight: 650; letter-spacing: -.085em; line-height: 1; font-variant-numeric: tabular-nums; }
+.metrics li > span { display: block; color: var(--muted); font-size: .91rem; margin-top: 7px; }
+.section { padding-block: clamp(54px,7.8vw,104px); border-bottom: 1px solid var(--line); }
+.section-head { margin-bottom: 25px; }
+.section-head h2 { font-size: clamp(2.25rem,5vw,4.6rem); letter-spacing: -.077em; line-height: 1.06; font-weight: 680; }
+.section-head .eyebrow { display: none; }
+.career { display: grid; grid-template-columns: minmax(190px, 1fr) minmax(0, 2.75fr); gap: clamp(20px,4vw,72px); }
+.career-intro p { max-width: 25ch; color: var(--muted); }
+.timeline { list-style: none; margin: 0; padding: 0 0 0 20px; border-left: 1px solid #bac0ed; }
+.role { position: relative; border-bottom: 1px solid var(--line); }
+.role::before { content: ""; position: absolute; left: -25px; top: 25px; border: 1px solid var(--accent); background: var(--paper); width: 8px; height: 8px; border-radius: 50%; }
+.role.current::before { background: var(--accent); box-shadow: 0 0 0 4px #2f3cef1c; }
+.role-heading { display: grid; grid-template-columns: minmax(8rem, .9fr) minmax(0,1.8fr) 32px; align-items: start; gap: 12px; padding: 16px 9px; min-height: 74px; list-style: none; border-radius: 8px; }
+.role-heading::-webkit-details-marker,.blog summary::-webkit-details-marker { display: none; }
+summary.role-heading:hover { background: #ebedfb; }
+.role-meta { display: flex; flex-direction: column; font-size: .83rem; color: var(--muted); }
+.role-meta time { font: .79rem/1.7 var(--mono); color: var(--accent); }
+.role-title h3 { font-size: 1.12rem; font-weight: 700; line-height: 1.29; }
+.role-title p { color: var(--muted); font-size: .91rem; margin-top: 4px; }
+.toggle { border-radius: 50%; border: 1px solid #c5c9e6; width: 30px; height: 30px; display: grid; place-items: center; color: var(--accent); }
+.toggle::before { content: "+"; font: 1.15rem var(--mono); }
+details[open] .toggle::before { content: "−"; }
+.role details[open] { background: #eff0fa; border-radius: 10px; }
+.role-notes { margin: 0; padding: 0 24px 20px 28px; color: #3d4056; }
+.role-notes li + li { margin-top: 8px; }
+.role-notes li::marker { color: var(--accent); }
+.expertise { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+.skill { padding: clamp(17px,2.5vw,27px); border: 1px solid var(--line); border-radius: 18px; background: var(--white); display: flex; flex-direction: column; min-height: 187px; }
+.skill h3 { font-size: 1.17rem; line-height: 1.3; font-weight: 680; }
+.skill p { color: var(--muted); margin: 9px 0 13px; }
+.skill small { color: #3544bb; margin-top: auto; font: .77rem/1.6 var(--mono); overflow-wrap: anywhere; }
+.honors { background: var(--night); color: #f9f8f4; }
+.honors .section-head { margin-bottom: 12px; }
+.honor-intro { color: #c2c6dd; margin-bottom: 25px; }
+.gallery { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; }
+.photo { min-width: 0; }
+.photo.feature { grid-column: span 2; grid-row: span 2; }
+.photo-button { display: flex; flex-direction: column; width: 100%; height: 100%; text-align: left; padding: 0; background: #252943; border: 1px solid #3a4061; border-radius: 16px; overflow: hidden; transition: border-color .25s, background .25s; }
+.photo-button:hover { border-color: #9fabff; background: #303658; }
+.photo-button:focus-visible { outline-color: #a7b5ff; }
+.photo-mat { position: relative; display: grid; place-items: center; width: 100%; flex: 1; background: radial-gradient(ellipse at 50% 30%, #464d75, #252943); }
+.photo-mat img { display: block; width: 100%; height: 166px; object-fit: contain; padding: 11px; transition: transform .25s; }
+.photo-button:hover img { transform: scale(1.035); }
+.feature .photo-mat img { height: 362px; padding: 17px; }
+.zoom { position: absolute; bottom: 9px; right: 9px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: #e7eafe; color: #222950; font: 1.1rem var(--mono); }
+.photo-caption { padding: 11px 12px 13px; }
+.photo-kind { display: block; color: #c5c9e5; font-size: .76rem; margin-bottom: 3px; }
+.photo-caption strong { display: block; font-size: .95rem; line-height: 1.32; }
+.honors-table { margin-top: 44px; }
+.honors-table h3 { margin-bottom: 12px; font-size: 1.35rem; font-weight: 660; }
+.award-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 27px; list-style: none; padding: 0; margin: 0; }
+.award-list li { display: grid; grid-template-columns: 79px minmax(0,1fr) auto; gap: 9px; align-items: start; padding: 12px 0; border-top: 1px solid #424965; }
+.award-list time,.rank { font: .77rem/1.6 var(--mono); }
+.award-list p { color: #bcc0d9; font-size: .85rem; }
+.rank { background: #353b64; color: #dee2ff; border-radius: 99px; padding: 3px 7px; white-space: nowrap; }
+.profile { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+.profile h3 { font-size: 1.14rem; }
+.profile p { color: var(--muted); margin-top: 5px; }
+.blog details { border-block: 1px solid var(--line); }
+.blog summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 15px 3px; list-style: none; }
+.blog p { color: var(--muted); max-width: 70ch; padding: 0 3px 17px; }
+.foot { display: flex; justify-content: space-between; gap: 12px; padding-block: 23px; color: var(--muted); font-size: .9rem; }
+.foot div { display: flex; gap: 16px; }
+.viewer { color: #f8f7f3; background: var(--night); border: 1px solid #596080; border-radius: 16px; width: min(960px,calc(100% - 26px)); max-height: calc(100% - 28px); padding: 0; overflow: auto; }
+.viewer::backdrop { background: #12152adf; }
+.viewer form { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; gap: 10px; }
+.viewer button { border: 1px solid #69749a; border-radius: 50%; background: transparent; min-width: 38px; min-height: 38px; }
+.viewer button:hover { background: #393f61; }
+.viewer img { display: block; width: 100%; height: min(72dvh,720px); object-fit: contain; background: #111426; }
+.viewer h2 { font-size: 1.04rem; padding: 10px 13px; }
+.viewer-controls { display: flex; gap: 6px; }
+@media(max-width: 1000px) {
+  :root { --wide: calc(100% - 60px); }
+  .hero { column-gap: 26px; }
+  .hero h1 { font-size: clamp(3.75rem,9vw,7rem); }
+}
+@media(max-width: 760px) {
+  :root { --wide: calc(100% - 36px); }
+  .hero { grid-template-columns: 1fr; gap: 26px; }
+  .hero h1 { font-size: clamp(3.8rem,13vw,7rem); }
+  .art { min-height: clamp(290px,64vw,410px); }
+  .career { grid-template-columns: 1fr; gap: 20px; }
+  .career-intro p { max-width: 55ch; }
+  .metrics,.expertise,.gallery { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .metrics li { padding: 16px 11px; }
+  .metrics li:nth-child(3) { border-left: 0; padding-left: 0; }
+  .metrics li:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .photo.feature { grid-row: auto; }
+  .feature .photo-mat img { height: 292px; }
+  .award-list,.profile { grid-template-columns: 1fr; }
+}
+@media(max-width: 510px) {
+  .bar { grid-template-columns: 1fr 1fr; grid-template-rows: 52px auto; height: auto; gap: 0; }
+  .language { grid-column: 2; grid-row: 1; }
+  .nav { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; gap: 8px; border-top: 1px solid var(--line); }
+  .nav a { display: flex; min-height: 42px; align-items: center; }
+  .expertise { grid-template-columns: 1fr; }
+  .skill { min-height: 0; }
+  .role-heading { grid-template-columns: minmax(0,1fr) 30px; gap: 3px; }
+  .role-meta { grid-column: 1/-1; flex-direction: row; gap: 8px; }
+  .photo-mat img { height: 143px; }
+  .foot { flex-wrap: wrap; }
+}
+@media(prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,*::before,*::after { transition: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="shell bar" id="top">
+<a class="identity" href="#top"><span class="monogram" aria-hidden="true">RP</span><span lang="zh-CN">普文俊</span><span lang="en">ROGER PU</span></a>
+<nav class="nav" aria-label="Navigation"><a href="#experience"><span lang="zh-CN">履历</span><span lang="en">Experience</span></a><a href="#skills"><span lang="zh-CN">专长</span><span lang="en">Expertise</span></a><a href="#honors"><span lang="zh-CN">荣誉</span><span lang="en">Recognition</span></a><a href="#notes"><span lang="zh-CN">博客</span><span lang="en">Blog</span></a></nav>
+<div class="language" aria-label="Language"><button type="button" data-language="zh-CN" lang="zh-CN" aria-pressed="true">中文</button><button type="button" data-language="en" lang="en" aria-pressed="false">EN</button></div>
+</header>
+<main>
+<section class="shell hero" aria-labelledby="name"><div class="hero-copy">
+<span class="eyebrow"><span lang="zh-CN">普文俊 · 职业履历</span><span lang="en">Career profile</span></span>
+<h1 id="name">Roger Pu<b>.</b></h1>
+<h2><span lang="zh-CN">云解决方案架构 · 站点可靠性</span><span lang="en">Cloud solutions architecture &amp; site reliability</span></h2>
+<p><span lang="zh-CN">从 4G 网络、Linux 运维和大规模在线服务，走到云架构与 AI 基础设施。现任字节跳动云高级解决方案架构师，曾负责腾讯云教育行业解决方案，并在腾讯会议和 QQ 从事站点可靠性工程。</span><span lang="en">My career spans 4G networking, Linux operations, and large-scale online services through to cloud architecture and AI infrastructure. I am a senior cloud solutions architect at ByteDance. At Tencent, I worked on education-sector cloud solutions and site reliability for VooV Meeting and QQ.</span></p>
+<div class="actions"><a class="button primary" href="#experience"><span lang="zh-CN">查看职业履历</span><span lang="en">Explore my experience</span></a><a class="button" href="#honors"><span lang="zh-CN">浏览荣誉原图</span><span lang="en">View awards and certificates</span></a></div>
+</div><div class="art"><canvas id="orbit" aria-hidden="true"></canvas><button type="button" class="motion" data-motion hidden aria-label="暂停流体动画" aria-pressed="false"></button></div></section>
+<ul class="shell metrics" aria-label="Career highlights">
+<li><strong>40+</strong><span lang="zh-CN">腾讯云教育行业客户</span><span lang="en">Education clients at Tencent Cloud</span></li>
+<li><strong>10,000+</strong><span lang="zh-CN">QQ 运维服务器规模</span><span lang="en">Servers maintained at QQ</span></li>
+<li><strong>&gt;50%</strong><span lang="zh-CN">腾讯云媒体处理成本节省</span><span lang="en">Media processing cost savings at Tencent Cloud</span></li>
+<li><strong>8</strong><span lang="zh-CN">领英荣誉记录</span><span lang="en">Honors listed on LinkedIn</span></li>
+</ul>
+<section class="shell section career" id="experience"><div class="career-intro">
+<header class="section-head"><span class="eyebrow">CAREER</span><h2><span lang="zh-CN">职业履历</span><span lang="en">Experience</span></h2></header>
+<p><span lang="zh-CN">从爱立信 4G 网络工程师到字节跳动云架构师，七段任职按时间倒序排列。展开职位可查看工作内容和成果。</span><span lang="en">Seven roles in reverse chronological order, from Ericsson to ByteDance. Open a role to see its responsibilities and results.</span></p>
+</div><ol class="timeline"><li class="role current"><div class="role-heading"><div class="role-meta"><time>2024.06 — <span lang="zh-CN">至今</span><span lang="en">Present</span></time><span><span lang="zh-CN">深圳</span><span lang="en">Shenzhen</span></span></div>
+ <div class="role-title"><h3><span lang="zh-CN">云高级解决方案架构师</span><span lang="en">Senior Cloud Solutions Architect</span></h3><p><span lang="zh-CN">字节跳动</span><span lang="en">ByteDance</span></p></div></div></li>
+<li class="role"><details open><summary class="role-heading"><div class="role-meta"><time>2021.03 — 2024.06</time><span><span lang="zh-CN">深圳</span><span lang="en">Shenzhen</span></span></div>
+ <div class="role-title"><h3><span lang="zh-CN">高级云解决方案架构师</span><span lang="en">Senior Cloud Solutions Architect</span></h3><p><span lang="zh-CN">腾讯云</span><span lang="en">Tencent Cloud</span></p></div><span class="toggle" aria-hidden="true"></span></summary><ul class="role-notes"><li><span lang="zh-CN">担任教育行业解决方案架构师，服务和支持 40 多家客户。结合音视频 PaaS 搭建在线课堂方案，借助微信和企业微信优化获客成本，并持续协助客户优化架构和 IT 成本。</span><span lang="en">Supported more than 40 education-sector clients. Designed online classrooms with audio and video PaaS, used WeChat and WeCom to help clients optimize acquisition costs, and advised on architecture and IT spending.</span></li><li><span lang="zh-CN">研究大语言模型，为部门同事开展技术培训，为销售和客户提供方案支持。协助客户用 NVIDIA GPU 开展 Llama 2 多机多卡微调，并结合向量数据库落地业务场景。</span><span lang="en">Researched large language models, trained colleagues, and supported sales and customer engagements. Helped customers fine-tune Llama 2 across multiple NVIDIA GPUs and machines and apply it with vector databases.</span></li><li><span lang="zh-CN">推动 H5 直播平台的 Web SDK 优化，改善投诉率指标（领英记录为 5%）。推动腾讯云 SCF 方案，节省超过 50% 的媒体处理成本。</span><span lang="en">Drove Web SDK improvements for an H5 live-streaming platform, with a 5% improvement in the complaint-rate metric reported on LinkedIn. Championed a serverless cloud function (SCF) solution that cut media-processing costs by more than 50%.</span></li><li><span lang="zh-CN">组合 ECDN、HTTPDNS、GAAP 和 Global VPC，将全球网络质量提升逾 10%。向负载均衡、COS、API 和点播团队反馈 5 项以上重要产品需求。</span><span lang="en">Combined ECDN, HTTPDNS, GAAP, and Global VPC to improve global network quality by more than 10%. Submitted five or more significant product requirements to the load balancing, COS, API, and VOD teams.</span></li></ul></details></li>
+<li class="role"><details><summary class="role-heading"><div class="role-meta"><time>2019.12 — 2021.03</time><span><span lang="zh-CN">深圳</span><span lang="en">Shenzhen</span></span></div>
+ <div class="role-title"><h3><span lang="zh-CN">高级站点可靠性工程师</span><span lang="en">Senior Site Reliability Engineer</span></h3><p><span lang="zh-CN">腾讯 · 腾讯会议</span><span lang="en">Tencent · VooV Meeting</span></p></div><span class="toggle" aria-hidden="true"></span></summary><ul class="role-notes"><li><span lang="zh-CN">规划和部署超过 10,000 个负载均衡器。开发部署工具，将部署周期由每周缩短到每天，并负责 WAF 维护。</span><span lang="en">Planned and deployed more than 10,000 load balancers. Built tools that moved deployments from weekly to daily and maintained the web application firewall.</span></li><li><span lang="zh-CN">通过数据分析和配置优化，将全球网络质量提升逾 10%。建立网络故障排查流程和工具，提升排障效率逾 20%。</span><span lang="en">Improved global network quality by more than 10% through data analysis and configuration changes. Built a troubleshooting workflow and tools that improved network diagnosis efficiency by more than 20%.</span></li><li><span lang="zh-CN">推进服务从虚拟机迁移到容器，改善 CPU 利用率逾 15%，提升部署效率逾 50%。</span><span lang="en">Moved services from virtual machines to containers, improving CPU utilization by more than 15% and deployment efficiency by more than 50%.</span></li></ul></details></li>
+<li class="role"><details><summary class="role-heading"><div class="role-meta"><time>2017.04 — 2019.11</time><span><span lang="zh-CN">深圳</span><span lang="en">Shenzhen</span></span></div>
+ <div class="role-title"><h3><span lang="zh-CN">站点可靠性工程师</span><span lang="en">Site Reliability Engineer</span></h3><p><span lang="zh-CN">腾讯 · QQ</span><span lang="en">Tencent · QQ</span></p></div><span class="toggle" aria-hidden="true"></span></summary><ul class="role-notes"><li><span lang="zh-CN">维护超过 10,000 台服务器，支撑春晚等业务场景。推动视频编码由 H.264 升级为 H.265、图片编码由 WebP 切换到 SharpP，节省超过 30% 的带宽。</span><span lang="en">Maintained more than 10,000 servers for workloads including the Spring Festival Gala. Cut bandwidth usage by more than 30% through video and image codec upgrades from H.264 to H.265 and from WebP to SharpP.</span></li><li><span lang="zh-CN">开发 DevOps 系统，用 Python pandas 和 Vue.js 建立容量数据分析系统并更新容量模型，支持成本管理。</span><span lang="en">Built DevOps tooling and used Python pandas and Vue.js to analyze capacity data and refine capacity models for cost control.</span></li></ul></details></li>
+<li class="role"><details><summary class="role-heading"><div class="role-meta"><time>2015.09 — 2017.04</time><span><span lang="zh-CN">广州</span><span lang="en">Guangzhou</span></span></div>
+ <div class="role-title"><h3><span lang="zh-CN">高级 Linux 系统管理员</span><span lang="en">Senior Linux System Administrator</span></h3><p><span lang="zh-CN">铂涛集团</span><span lang="en">Plateno Group</span></p></div><span class="toggle" aria-hidden="true"></span></summary><ul class="role-notes"><li><span lang="zh-CN">使用 Python Flask 和 Ext JS 开发运维自动化平台，用 OpenResty 搭建 API 网关和 WAF，管理超过 100 个 API。</span><span lang="en">Built a Flask and Ext JS operations platform and an OpenResty gateway to manage more than 100 APIs, along with a web application firewall.</span></li><li><span lang="zh-CN">维护超过 500 台 Linux 服务器，支撑峰值超过 10,000 QPS 的 Java 网站。</span><span lang="en">Maintained more than 500 Linux servers supporting a Java site handling over 10,000 queries per second.</span></li></ul></details></li>
+<li class="role"><details><summary class="role-heading"><div class="role-meta"><time>2014.11 — 2015.09</time><span><span lang="zh-CN">广州</span><span lang="en">Guangzhou</span></span></div>
+ <div class="role-title"><h3><span lang="zh-CN">Linux 系统管理员</span><span lang="en">Linux System Administrator</span></h3><p><span lang="zh-CN">巴图鲁</span><span lang="en">Baturu</span></p></div><span class="toggle" aria-hidden="true"></span></summary><ul class="role-notes"><li><span lang="zh-CN">维护超过 100 台 Linux 服务器，负责环境配置和故障排查，通过脚本提高部署效率。</span><span lang="en">Maintained more than 100 Linux servers, configured environments, diagnosed incidents, and scripted recurring deployment tasks.</span></li></ul></details></li>
+<li class="role"><details><summary class="role-heading"><div class="role-meta"><time>2013.03 — 2014.11</time><span><span lang="zh-CN">广佛地区</span><span lang="en">Guangzhou–Foshan</span></span></div>
+ <div class="role-title"><h3><span lang="zh-CN">4G 网络工程师</span><span lang="en">4G Network Engineer</span></h3><p><span lang="zh-CN">爱立信</span><span lang="en">Ericsson</span></p></div><span class="toggle" aria-hidden="true"></span></summary><ul class="role-notes"><li><span lang="zh-CN">通过网络配置调整改善 4G 网络性能，编写 Python 脚本辅助数据分析。</span><span lang="en">Improved 4G network performance through configuration tuning and wrote Python scripts for data analysis.</span></li></ul></details></li></ol></section>
+<section class="shell section" id="skills"><header class="section-head"><span class="eyebrow">EXPERTISE</span><h2><span lang="zh-CN">技术专长</span><span lang="en">Expertise</span></h2></header><div class="expertise">
+<article class="skill"><h3><span lang="zh-CN">云解决方案</span><span lang="en">Cloud solutions</span></h3><p><span lang="zh-CN">为教育、Web、直播和音视频场景设计云端架构，具备数百种云产品的实践经验，覆盖网络加速、存储、无服务器计算和音视频服务。</span><span lang="en">Designs cloud architectures for education, web, live streaming, and media. Hands-on experience spans hundreds of cloud products across network acceleration, storage, serverless computing, and media services.</span></p><small>SCF · ECDN · COS · VOD · Audio/Video PaaS</small></article>
+<article class="skill"><h3><span lang="zh-CN">站点可靠性</span><span lang="en">Site reliability</span></h3><p><span lang="zh-CN">从 Linux 主机、监控和负载均衡，到容器迁移、部署自动化和容量分析。</span><span lang="en">Works across Linux systems, monitoring and load balancing, as well as container migration, deployment automation, and capacity analysis.</span></p><small>Linux · Shell · Zabbix · Docker · Amazon EKS · Nginx · HAProxy</small></article>
+<article class="skill"><h3><span lang="zh-CN">网络与应用防护</span><span lang="en">Networking &amp; application protection</span></h3><p><span lang="zh-CN">排查 HTTP(S) 和 TCP/IP 问题，熟悉防火墙、WAF、DDoS 防护和跨区域网络接入。</span><span lang="en">Diagnoses HTTP(S) and TCP/IP issues. Familiar with firewalls, web application firewalls, DDoS protection, and cross-region access.</span></p><small>tcpdump · Wireshark · WAF · HTTPDNS · GAAP · Global VPC</small></article>
+<article class="skill"><h3><span lang="zh-CN">全栈与工程自动化</span><span lang="en">Full stack &amp; automation</span></h3><p><span lang="zh-CN">以 Web 应用、数据分析、桌面工具和运维自动化为主要开发场景。</span><span lang="en">Builds web applications, data analysis workflows, desktop tools, and operations automation.</span></p><small>Python · Flask · pandas · Vue.js · Java · JavaScript · Ext JS · MySQL · Redis · Lua · Electron</small></article>
+<article class="skill"><h3><span lang="zh-CN">大模型与 AI 基础设施</span><span lang="en">LLMs &amp; AI infrastructure</span></h3><p><span lang="zh-CN">熟悉大模型训练与推理流程、GPU 选型和算力评估。有 Llama 2 多机多卡微调和向量数据库应用支持经历，也接触过个性化推荐场景。</span><span lang="en">Familiar with LLM training and inference, GPU selection, and compute assessment. Has supported distributed Llama 2 fine-tuning and vector database applications, with exposure to personalized recommendations.</span></p><small>Llama 2 · NVIDIA GPU · Vector databases</small></article>
+<article class="skill"><h3><span lang="zh-CN">技术项目与协作</span><span lang="en">Technical delivery &amp; collaboration</span></h3><p><span lang="zh-CN">结合客户咨询、项目管理、技术带教和产品需求反馈推进交付。</span><span lang="en">Brings together customer consulting, project management, technical mentoring, and product feedback to deliver solutions.</span></p></article>
+</div></section>
+<section class="section honors" id="honors"><div class="shell"><header class="section-head"><span class="eyebrow">RECOGNITION</span><h2><span lang="zh-CN">荣誉与认证</span><span lang="en">Awards &amp; credentials</span></h2></header>
+<p class="honor-intro"><span lang="zh-CN">来自领英履历的奖杯、表彰、导师聘书和认证。点击图片查看原图。</span><span lang="en">Trophies, commendations, a mentor appointment, and certificates from my LinkedIn profile. Select an image to view it full size.</span></p>
+<div class="gallery"><figure class="photo feature"><button type="button" class="photo-button" data-photo="0" aria-labelledby="photo-5"><span class="photo-mat"><img src="assets/linkedin-5.jpg" alt="" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">+</span></span><span class="photo-caption"><span class="photo-kind"><span lang="zh-CN">腾讯荣誉</span><span lang="en">Tencent award</span></span><strong id="photo-5"><span lang="zh-CN">2023 上半年优秀贡献者</span><span lang="en">Outstanding Contributor · 2023 H1</span></strong></span></button></figure>
+<figure class="photo"><button type="button" class="photo-button" data-photo="1" aria-labelledby="photo-1"><span class="photo-mat"><img src="assets/linkedin-1.jpg" alt="" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">+</span></span><span class="photo-caption"><span class="photo-kind"><span lang="zh-CN">腾讯项目奖</span><span lang="en">Tencent project award</span></span><strong id="photo-1"><span lang="zh-CN">春节红包项目最佳贡献</span><span lang="en">Best Contributor · Spring Festival Red Packets</span></strong></span></button></figure>
+<figure class="photo"><button type="button" class="photo-button" data-photo="2" aria-labelledby="photo-3"><span class="photo-mat"><img src="assets/linkedin-3.jpg" alt="" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">+</span></span><span class="photo-caption"><span class="photo-kind"><span lang="zh-CN">腾讯奖杯</span><span lang="en">Tencent trophy</span></span><strong id="photo-3"><span lang="zh-CN">2017 下半年绩效突出者</span><span lang="en">Outstanding Performance · 2017 H2</span></strong></span></button></figure>
+<figure class="photo"><button type="button" class="photo-button" data-photo="3" aria-labelledby="photo-4"><span class="photo-mat"><img src="assets/linkedin-4.jpg" alt="" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">+</span></span><span class="photo-caption"><span class="photo-kind"><span lang="zh-CN">腾讯奖杯</span><span lang="en">Tencent trophy</span></span><strong id="photo-4"><span lang="zh-CN">2019 上半年绩效突出者</span><span lang="en">Outstanding Performance · 2019 H1</span></strong></span></button></figure>
+<figure class="photo"><button type="button" class="photo-button" data-photo="4" aria-labelledby="photo-8"><span class="photo-mat"><img src="assets/linkedin-8.jpg" alt="" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">+</span></span><span class="photo-caption"><span class="photo-kind"><span lang="zh-CN">腾讯荣誉 · 以图片文字为准</span><span lang="en">Tencent award · dated as shown in image</span></span><strong id="photo-8"><span lang="zh-CN">2022 上半年优秀贡献者</span><span lang="en">Outstanding Contributor · 2022 H1</span></strong></span></button></figure>
+<figure class="photo"><button type="button" class="photo-button" data-photo="5" aria-labelledby="photo-2"><span class="photo-mat"><img src="assets/linkedin-2.jpg" alt="" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">+</span></span><span class="photo-caption"><span class="photo-kind"><span lang="zh-CN">腾讯项目奖</span><span lang="en">Tencent project award</span></span><strong id="photo-2"><span lang="zh-CN">腾讯项目奖杯</span><span lang="en">Tencent project trophy</span></strong></span></button></figure>
+<figure class="photo"><button type="button" class="photo-button" data-photo="6" aria-labelledby="photo-6"><span class="photo-mat"><img src="assets/linkedin-6.jpg" alt="" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">+</span></span><span class="photo-caption"><span class="photo-kind"><span lang="zh-CN">腾讯学院</span><span lang="en">Tencent Academy</span></span><strong id="photo-6"><span lang="zh-CN">新员工导师聘书</span><span lang="en">New Employee Mentor Appointment</span></strong></span></button></figure>
+<figure class="photo"><button type="button" class="photo-button" data-photo="7" aria-labelledby="photo-7"><span class="photo-mat"><img src="assets/linkedin-7.jpg" alt="" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">+</span></span><span class="photo-caption"><span class="photo-kind"><span lang="zh-CN">腾讯云 TCA · 历史证书</span><span lang="en">Tencent Cloud TCA · past credential</span></span><strong id="photo-7"><span lang="zh-CN">云架构助理工程师认证</span><span lang="en">Solutions Architect Associate Engineer</span></strong></span></button></figure>
+<figure class="photo"><button type="button" class="photo-button" data-photo="8" aria-labelledby="photo-9"><span class="photo-mat"><img src="assets/linkedin-9.jpg" alt="" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">+</span></span><span class="photo-caption"><span class="photo-kind"><span lang="zh-CN">腾讯云 TCP · 历史证书</span><span lang="en">Tencent Cloud TCP · past credential</span></span><strong id="photo-9"><span lang="zh-CN">云运维专业工程师认证</span><span lang="en">SysOps Professional Engineer</span></strong></span></button></figure></div>
+<div class="honors-table"><h3><span lang="zh-CN">领英荣誉记录</span><span lang="en">Honors listed on LinkedIn</span></h3><ol class="award-list"><li><time>2023 H1</time><div><strong><span lang="zh-CN">腾讯优秀贡献者</span><span lang="en">Tencent Outstanding Contributor</span></strong><p><span lang="zh-CN">腾讯</span><span lang="en">Tencent</span></p></div></li>
+<li><time>2022 H2</time><div><strong><span lang="zh-CN">腾讯优秀贡献者</span><span lang="en">Tencent Outstanding Contributor</span></strong><p><span lang="zh-CN">腾讯</span><span lang="en">Tencent</span></p></div><span class="rank">Top 15%</span></li>
+<li><time>2019 H1</time><div><strong><span lang="zh-CN">绩效突出 · Good+</span><span lang="en">Good+ performance</span></strong><p><span lang="zh-CN">腾讯</span><span lang="en">Tencent</span></p></div><span class="rank">Top 15%</span></li>
+<li><time>2018</time><div><strong><span lang="zh-CN">春节项目最佳贡献者</span><span lang="en">Best Contributor, Spring Festival project</span></strong><p><span lang="zh-CN">腾讯</span><span lang="en">Tencent</span></p></div></li>
+<li><time>2017 H2</time><div><strong><span lang="zh-CN">绩效突出 · Good+</span><span lang="en">Good+ performance</span></strong><p><span lang="zh-CN">腾讯</span><span lang="en">Tencent</span></p></div><span class="rank">Top 15%</span></li>
+<li><time>2016</time><div><strong><span lang="zh-CN">卓越绩效</span><span lang="en">Outstanding KPI performance</span></strong><p><span lang="zh-CN">铂涛集团</span><span lang="en">Plateno Group</span></p></div><span class="rank">Top 10%</span></li>
+<li><time>2015 Q2</time><div><strong><span lang="zh-CN">技术中心优秀员工</span><span lang="en">Outstanding Employee, Technology Center</span></strong><p><span lang="zh-CN">巴图鲁</span><span lang="en">Baturu</span></p></div><span class="rank">Top 10%</span></li>
+<li><time>2014</time><div><strong><span lang="zh-CN">年度绩效超出预期</span><span lang="en">Exceeds Expectations, annual KPI</span></strong><p><span lang="zh-CN">爱立信</span><span lang="en">Ericsson</span></p></div><span class="rank">Top 10%</span></li></ol></div>
+</div></section>
+<section class="shell section profile" id="education"><div><header class="section-head"><span class="eyebrow">EDUCATION</span><h2><span lang="zh-CN">教育背景</span><span lang="en">Education</span></h2></header><h3><span lang="zh-CN">西安理工大学</span><span lang="en">Xi’an University of Technology</span></h3><p><span lang="zh-CN">工学学士 · 材料科学与工程</span><span lang="en">Bachelor of Engineering · Materials Science and Engineering</span></p></div>
+<div><header class="section-head"><span class="eyebrow">LANGUAGES</span><h2><span lang="zh-CN">语言能力</span><span lang="en">Languages</span></h2></header><p><span lang="zh-CN">中文 · 母语或双语水平</span><span lang="en">Chinese · Native or bilingual proficiency</span></p><p><span lang="zh-CN">英语 · 职业工作水平</span><span lang="en">English · Professional working proficiency</span></p></div></section>
+<section class="shell section blog" id="notes"><header class="section-head"><span class="eyebrow">BLOG</span><h2><span lang="zh-CN">技术博客</span><span lang="en">Technical blog</span></h2></header>
+<details id="notes-pages"><summary><strong><span lang="zh-CN">用 GitHub Pages 搭建个人站（示例）</span><span lang="en">A personal site with GitHub Pages (sample)</span></strong><span class="toggle" aria-hidden="true"></span></summary>
+<p><span lang="zh-CN">把主页和博客放进 Git 仓库，可以通过提交历史追踪每次修改。接入自有域名时，先在 GitHub Pages 绑定域名，再添加 DNS 记录。证书签发后，用 HTTPS 检查首页和文章链接。</span><span lang="en">Keeping the site in a Git repository gives the homepage and blog a revision history. Configure the custom domain in GitHub Pages before adding DNS records. Once the certificate is ready, check the homepage and article links over HTTPS.</span></p></details></section>
+</main>
+<footer class="shell foot"><span><span lang="zh-CN">普文俊 · 职业履历</span><span lang="en">Roger Pu · Career profile</span></span><div><a href="https://www.linkedin.com/in/puwenjun/">LinkedIn</a><a href="#top"><span lang="zh-CN">返回顶部</span><span lang="en">Back to top</span></a></div></footer>
+<dialog class="viewer" aria-labelledby="viewer-title">
+<form method="dialog"><div class="viewer-controls"><button type="button" data-step="-1" aria-label="Previous image">‹</button><button type="button" data-step="1" aria-label="Next image">›</button></div><output></output><button aria-label="Close image viewer">×</button></form>
+<img alt=""><h2 id="viewer-title"></h2>
+</dialog>
+<script>
+const languageButtons = document.querySelectorAll("[data-language]");
+const dialog = document.querySelector(".viewer");
+const photos = [...document.querySelectorAll("[data-photo]")];
+let currentPhoto = 0;
+function showPhoto(index) {
+  currentPhoto = (index + photos.length) % photos.length;
+  const photo = photos[currentPhoto];
+  const image = dialog.querySelector("img");
+  const caption = photo.querySelector("strong").cloneNode(true);
+  caption.removeAttribute("id");
+  image.src = photo.querySelector("img").getAttribute("src");
+  image.alt = caption.querySelector(`span[lang="${document.documentElement.lang}"]`).textContent;
+  dialog.querySelector("h2").replaceChildren(caption);
+  dialog.querySelector("output").textContent = `${currentPhoto + 1} / ${photos.length}`;
+}
+for (const photo of photos) {
+  photo.addEventListener("click", () => {
+    showPhoto(Number(photo.dataset.photo));
+    dialog.showModal();
+  });
+}
+for (const button of dialog.querySelectorAll("[data-step]")) {
+  button.addEventListener("click", () => showPhoto(currentPhoto + Number(button.dataset.step)));
+}
+dialog.addEventListener("keydown", (event) => {
+  if (event.key === "ArrowLeft") showPhoto(currentPhoto - 1);
+  if (event.key === "ArrowRight") showPhoto(currentPhoto + 1);
+});
+for (const button of languageButtons) {
+  button.addEventListener("click", () => {
+    const language = button.dataset.language;
+    document.documentElement.lang = language;
+    document.querySelector("[data-motion]").setAttribute("aria-label", language === "en" ? "Pause fluid animation" : "暂停流体动画");
+    document.title = language === "en" ? "Roger Pu · Career & Recognition" : "普文俊 · 职业履历与荣誉";
+    for (const option of languageButtons) option.setAttribute("aria-pressed", String(option === button));
+  });
+}
+const canvas = document.getElementById("orbit");
+const art = canvas.closest(".art");
+const motionButton = art.querySelector("[data-motion]");
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+const gl = canvas.getContext("webgl", { antialias: false, alpha: false, powerPreference: "low-power" });
+const vertex = `
+attribute vec2 position;
+void main() { gl_Position = vec4(position, 0.0, 1.0); }`;
+const fragment = `
+precision highp float;
+uniform vec2 resolution;
+uniform vec2 pointer;
+uniform float time;
+const vec3 ink = vec3(0.03, 0.055, 0.33);
+const vec3 blue = vec3(0.18, 0.32, 1.0);
+const vec3 pearl = vec3(0.82, 0.89, 1.0);
+mat2 rotate(float a) { return mat2(cos(a), -sin(a), sin(a), cos(a)); }
+float smoothMin(float a, float b, float k) {
+  float h = clamp(0.5 + 0.5 * (b - a) / k, 0.0, 1.0);
+  return mix(b, a, h) - k * h * (1.0 - h);
+}
+float surface(vec3 p) {
+  p.xy = rotate(-0.42 + 0.13 * sin(time * 0.43)) * p.xy;
+  p.xz = rotate(time * 0.24 + pointer.x * 0.34) * p.xz;
+  p.yz = rotate(pointer.y * 0.21) * p.yz;
+  vec3 q = p + 0.105 * sin(p.yzx * 3.4 + time * 0.77);
+  float body = length(q * vec3(1.10, 0.88, 1.13)) - 0.77;
+  float lobe = length(q - vec3(0.39, 0.47 + 0.15 * sin(time * 0.66), 0.32)) - 0.49;
+  float tail = length(q - vec3(-0.42, -0.52, -0.12 + 0.14 * cos(time * 0.52))) - 0.43;
+  return smoothMin(smoothMin(body, lobe, 0.52), tail, 0.48) + 0.062 * sin(p.x * 6.0 + p.y * 4.8 + p.z * 2.0 + time * 0.63);
+}
+vec3 normalAt(vec3 p) {
+  vec2 n = vec2(0.0023, 0.0);
+  return normalize(vec3(
+    surface(p + n.xyy) - surface(p - n.xyy),
+    surface(p + n.yxy) - surface(p - n.yxy),
+    surface(p + n.yyx) - surface(p - n.yyx)
+  ));
+}
+vec3 reflectStudio(vec3 r) {
+  float horizon = smoothstep(-0.19, 0.13, r.y);
+  vec3 env = mix(ink, blue, horizon);
+  float softbox = exp(-8.0 * abs(r.y + r.x * 0.37 - 0.46));
+  float sidebox = exp(-13.0 * abs(r.x + r.y * 0.49 + 0.52));
+  float upper = smoothstep(0.38, 0.87, r.y + r.z * 0.24);
+  env = mix(env, pearl, clamp(0.76 * softbox + 0.64 * sidebox + 0.42 * upper, 0.0, 1.0));
+  env += 0.32 * pow(max(0.0, dot(r, normalize(vec3(-0.6, 0.87, 0.55)))), 14.0);
+  return env;
+}
+void main() {
+  vec2 uv = (2.0 * gl_FragCoord.xy - resolution) / min(resolution.x, resolution.y);
+  vec2 screen = uv + vec2(0.01, 0.015);
+  vec3 background = mix(vec3(0.83, 0.87, 0.98), vec3(0.66, 0.74, 0.97), clamp(0.23 + length(uv + vec2(-0.18, -0.16)) * 0.40, 0.0, 1.0));
+  float shadow = exp(-9.0 * pow(screen.x, 2.0) - 54.0 * pow(screen.y + 0.79, 2.0));
+  background -= shadow * vec3(0.15, 0.16, 0.09);
+  vec3 origin = vec3(0.0, 0.0, 3.8);
+  vec3 direction = normalize(vec3((screen - pointer * 0.026) * 0.49, -1.30));
+  float t = 2.3;
+  float d = 1.0;
+  for (int i = 0; i < 44; i++) {
+    d = surface(origin + direction * t);
+    if (d < 0.0025 || t > 5.0) break;
+    t += d * 0.72;
+  }
+  if (d < 0.0025 && t < 5.0) {
+    vec3 p = origin + direction * t;
+    vec3 n = normalAt(p);
+    vec3 reflected = reflect(direction, n);
+    float rim = pow(1.0 - max(0.0, dot(n, -direction)), 2.2);
+    float light = max(0.0, dot(n, normalize(vec3(-0.46, 0.79, 0.38))));
+    vec3 color = reflectStudio(reflected) * (0.73 + 0.31 * light) + 0.11 * blue * light;
+    color = mix(color, vec3(0.75, 0.83, 1.0), rim * 0.59);
+    gl_FragColor = vec4(clamp(color, 0.0, 1.0), 1.0);
+  } else {
+    gl_FragColor = vec4(background, 1.0);
+  }
+}`;
+
+function compileShader(type, source) {
+  const shader = gl.createShader(type);
+  gl.shaderSource(shader, source);
+  gl.compileShader(shader);
+  if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(shader));
+  return shader;
+}
+
+function mountFluid() {
+  if (!gl) return;
+  const program = gl.createProgram();
+  gl.attachShader(program, compileShader(gl.VERTEX_SHADER, vertex));
+  gl.attachShader(program, compileShader(gl.FRAGMENT_SHADER, fragment));
+  gl.linkProgram(program);
+  if (!gl.getProgramParameter(program, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(program));
+  gl.useProgram(program);
+  const triangle = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, triangle);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  const position = gl.getAttribLocation(program, "position");
+  gl.enableVertexAttribArray(position);
+  gl.vertexAttribPointer(position, 2, gl.FLOAT, false, 0, 0);
+  const size = gl.getUniformLocation(program, "resolution");
+  const clock = gl.getUniformLocation(program, "time");
+  const cursor = gl.getUniformLocation(program, "pointer");
+  let frame = 0;
+  let visible = true;
+  let playing = !reduceMotion.matches;
+  let elapsed = 0;
+  let last = 0;
+  let targetX = 0, targetY = 0, x = 0, y = 0;
+
+  function draw() {
+    gl.uniform2f(size, canvas.width, canvas.height);
+    gl.uniform1f(clock, elapsed);
+    gl.uniform2f(cursor, x, y);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  }
+  function resize() {
+    const scale = Math.min(1.15, 650 / Math.max(art.clientWidth, art.clientHeight, 1));
+    canvas.width = Math.max(1, Math.round(art.clientWidth * scale));
+    canvas.height = Math.max(1, Math.round(art.clientHeight * scale));
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    draw();
+  }
+  function tick(now) {
+    if (now - last >= 24) {
+      elapsed += last ? Math.min(now - last, 55) * 0.001 : 0;
+      last = now;
+      x += (targetX - x) * 0.08;
+      y += (targetY - y) * 0.08;
+      draw();
+    }
+    frame = requestAnimationFrame(tick);
+  }
+  function updatePlayback() {
+    cancelAnimationFrame(frame);
+    last = 0;
+    motionButton.setAttribute("aria-pressed", String(!playing));
+    if (playing && visible && !document.hidden) frame = requestAnimationFrame(tick);
+  }
+  art.addEventListener("pointermove", (event) => {
+    if (event.pointerType !== "mouse") return;
+    const bounds = art.getBoundingClientRect();
+    targetX = (event.clientX - bounds.left) / bounds.width * 2 - 1;
+    targetY = 1 - (event.clientY - bounds.top) / bounds.height * 2;
+  });
+  art.addEventListener("pointerleave", () => { targetX = 0; targetY = 0; });
+  motionButton.addEventListener("click", () => { playing = !playing; updatePlayback(); });
+  reduceMotion.addEventListener("change", () => { playing = !reduceMotion.matches; updatePlayback(); });
+  document.addEventListener("visibilitychange", updatePlayback);
+  new ResizeObserver(resize).observe(art);
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    updatePlayback();
+  }).observe(art);
+  canvas.addEventListener("webglcontextlost", () => {
+    playing = false;
+    updatePlayback();
+    delete art.dataset.ready;
+    motionButton.hidden = true;
+  });
+  resize();
+  art.dataset.ready = "true";
+  motionButton.hidden = false;
+  updatePlayback();
+}
+
+try { mountFluid(); } catch (error) { console.warn("Fluid artwork unavailable", error); }
+</script>
+</body>
+</html>
